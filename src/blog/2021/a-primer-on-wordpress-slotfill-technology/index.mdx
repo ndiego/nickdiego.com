@@ -23,7 +23,7 @@ One of the best qualities of WordPress is its extensibility. Whether you want to
 
 Plugin development aside, if you have ever tinkered with a WordPress theme you have undoubtedly come into contact with hooks. Actions and filters are everywhere in WordPress. Take one look at a theme's `functions.php` file and you will find numerous instances of `add_action()` and `add_filter()`.
 
-Traditional WordPress hooks, however, are based in PHP. With WordPress quickly moving to React due to the Block Editor, many new projects will likely be built almost entirely in JavaScript. This does not mean that PHP hooks will be going away, but it does require new technology to provide similar extensibility when working with JavaScript. I ran into this problem myself with my [Block Visibility](https://www.blockvisibilitywp.com/) plugin.
+Traditional WordPress hooks, however, are based in PHP. With WordPress quickly moving to React due to the Block Editor, many new projects will likely be built almost entirely in JavaScript. This does not mean that PHP hooks will be going away, but it does require new technology to provide similar extensibility when working with JavaScript. I ran into this problem myself with my [Block Visibility](https://wordpress.org/plugins/block-visibility/) plugin.
 
 Now there is actually an analogous [hook API for JavaScript](https://developer.wordpress.org/block-editor/developers/filters/), and I will be using it in this article's example, but I want to showcase how you can use SlotFill to accomplish many of your extensibility needs in JavaScript.
 
