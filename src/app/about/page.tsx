@@ -2,7 +2,7 @@ import type { Metadata } from "next";
 import { Link } from "@/components/ui/link";
 
 const description =
-  "Product Marketing Manager at Automattic, WordPress Core contributor, plugin developer, and retired hospitality marketer.";
+  "Growth & Data at Automattic, WordPress Core contributor, builder of Spellbinder, and retired hospitality marketer.";
 
 export const metadata: Metadata = {
   title: "About",
@@ -39,18 +39,22 @@ export default function AboutPage() {
 
       <div className="space-y-6">
         <p className="text-copy text-pretty leading-relaxed">
-          I&apos;m a developer and WordPress core contributor with experience
-          building and maintaining a range of tools and products. After many
-          years working professionally on WordPress across developer relations
-          and product marketing, I&apos;m now focused on{" "}
-          <Link href="https://spellbinder.gg">Spellbinder.gg</Link>.
+          I&apos;m a developer and WordPress Core contributor with experience
+          building and maintaining a range of tools and products. I work on the
+          Growth &amp; Data team at{" "}
+          <Link href="https://automattic.com">Automattic</Link>, where
+          I&apos;m currently working on{" "}
+          <Link href="https://wordpress.studio">WordPress Studio</Link>. I
+          also contribute to the WordPress project across the Meta, Core AI,
+          and Core teams.
         </p>
 
         <p className="text-copy text-pretty leading-relaxed">
-          Spellbinder is a platform for Magic: The Gathering discovery,
-          analysis, deck building, and collection management. Built with
-          Next.js and powered by AI-driven workflows, it&apos;s where
-          I&apos;m channeling most of my energy right now.
+          On the side, I build{" "}
+          <Link href="https://spellbinder.gg">Spellbinder</Link>, a platform
+          for Magic: The Gathering discovery, analysis, deck building, and
+          collection management. It&apos;s built with Next.js and powered by
+          AI-driven workflows.
         </p>
 
         <p className="text-copy text-pretty leading-relaxed">
